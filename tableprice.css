@@ -1,0 +1,191 @@
+       /* Pricing Section */
+       .pricing-section {
+        background-color: #fff;
+        padding: 5rem 0;
+    }
+    
+    /* Pricing Switch Container */
+    .pricing-switch {
+        background-color: #f8f9fa;
+        border-radius: 50px;
+        padding: 5px;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 40px;
+    }
+    
+    /* Pricing Switch Buttons */
+    .btn-switch {
+        background-color: var(--btn-color);
+        color: white;
+        border: none;
+        border-radius: 0.375rem;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        cursor: pointer;
+        font-weight: 600;
+        text-align: center;
+        transition: background-color 0.3s, transform 0.2s ease;
+        box-shadow: 0 4px 6px var(--shadow-color);
+    }
+    
+    .btn-switch.active {
+        background-color: var(--btn-hover-color);
+        box-shadow: 0 6px 10px var(--hover-shadow-color);
+    }
+    
+    .btn-switch:hover,
+    .btn-switch:focus {
+        background-color: var(--btn-hover-color);
+        transform: translateY(-2px);
+        outline: none;
+        box-shadow: 0 6px 10px var(--hover-shadow-color);
+    }
+    
+    .btn-switch:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 4px var(--shadow-color);
+    }
+    
+    /* Responsive Pricing Switch */
+    @media (max-width: 576px) {
+        .pricing-switch {
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+    }
+    
+    /* Pricing Cards */
+    .price-card {
+        border: 1px solid #dee2e6;
+        border-radius: 12px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+        transition: transform 0.2s ease-in-out;
+        box-shadow: 0 4px 6px var(--shadow-color);
+    }
+    
+    .price-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px var(--hover-shadow-color);
+    }
+    
+    .price-section {
+        margin-bottom: 15px;
+    }
+    
+    /* Annual and Binneal Pricing */
+    .price-annual,
+    .price-binneal {
+        display: none;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    }
+    
+    .price-annual.active,
+    .price-binneal.active {
+        display: inline;
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    /* Pricing Card Features */
+    .feature-highlight {
+        background-color: #f8f9fa;
+        border-radius: 8px;
+        padding: 15px;
+        margin-bottom: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    }
+    
+    .feature-list {
+        list-style: none;
+        padding-left: 0;
+    }
+    
+    .feature-highlight ul {
+        list-style: none; /* Removes bullets */
+        padding-left: 0; /* Removes default left padding */
+        margin: 0; /* Removes default margin */
+    }
+    
+    .feature-highlight ul li {
+        margin-bottom: 8px; /* Adds spacing between list items */
+        display: flex;
+        align-items: center; /* Aligns content vertically */
+        gap: 8px; /* Adds space between items if needed */
+    }
+    
+    .feature-icon {
+        color: #212529;
+        width: 20px;
+        min-width: 20px;
+    }
+    
+    /* Buy Now Button */
+    .btn-buy {
+        background-color: #0769a5ce;
+        color: white;
+        border-radius: 0.375rem;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+        text-align: center;
+        width: 100%;
+        box-shadow: 0 4px 6px var(--shadow-color);
+        transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+    }
+    
+    .btn-buy:hover,
+    .btn-buy:focus {
+        background-color: var(--btn-hover-color);
+        transform: translateY(-2px);
+        outline: none;
+        box-shadow: 0 6px 10px var(--hover-shadow-color);
+    }
+    
+    .btn-buy:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 4px var(--shadow-color);
+    }
+    
+    /* Responsive Pricing Cards */
+    @media (max-width: 992px) {
+        .row-cols-lg-4 > .col {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .row-cols-lg-4 > .col {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+    }
+    
+    /* Responsive Row Gutter */
+    .row-cols-lg-4 > .col {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .row {
+        margin-left: -10px;
+        margin-right: -10px;
+    }
+    
+    /* Original Price Styling */
+    .original-price {
+        text-decoration: line-through;
+        color: #6c757d;
+        font-size: 0.9rem;
+    }
